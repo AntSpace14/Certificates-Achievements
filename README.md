@@ -1,3 +1,3 @@
-# Resume-and-Achievements
+# Achievements
 
-Here I've uploaded my resume and key achievements/certificates for reference
+Here I've uploaded my key achievements/certificates for reference
